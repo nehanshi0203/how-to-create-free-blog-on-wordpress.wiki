@@ -1,11 +1,6 @@
 # Table of Contents
 
-
-## Things to be Noted Before Getting Started
-
-* Users must use either A laptop or a Desktop for the process, so as to complete the process smoothly.
-
-# Lets Get Started
+# Follow the steps to Publish your Free blog.
 
 To publish a free blog on wordpress.com, follow the steps given below:-
 
@@ -57,3 +52,24 @@ To publish a free blog on wordpress.com, follow the steps given below:-
 
 16. Once all the details are filled and the user feels that the website is now ready for launch.
 
+![publish](https://github.com/nehanshi0203/how-to-create-free-blog-on-wordpress/blob/main/Screenshot_20210707-144935_YouTube.jpg)
+
+17.As seen in the above frame , After the completion when the site is ready to be launched. Users must click on the publish button in the top right corner.
+
+18. The site is now launched.  You can share the link of the site with your near and dear ones to show them your work.
+
+## Important Tips.
+
+* Users must use either A laptop or a Desktop for the process, so as to complete the process smoothly.
+
+* The domain name always looks perfect when its short and simple.
+
+* When the site is not ready completely, users are advised not to publish their sites but rather save them as drafts.
+
+* A preview option is available on the platform - Through which users can see the preview of their website in different forms.
+
+* Following all the steps - Will help you create a beautiful blogging website of the user.
+
+* Once the user has created the site, our team wishes them Heartiest congratulation and a great Experience Exploring new things on Word press.
+
+# THANKYOU!
