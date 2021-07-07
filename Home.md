@@ -52,3 +52,8 @@ To publish a free blog on wordpress.com, follow the steps given below:-
 14. As the users wish to create a blog.
 
 15. They must create a page of blog with the layout of their choice and type up the write up.
+ 
+![layout](https://github.com/nehanshi0203/how-to-create-free-blog-on-wordpress/blob/main/IMG-0124.jpg)
+
+16. Once all the details are filled and the user feels that the website is now ready for launch.
+
