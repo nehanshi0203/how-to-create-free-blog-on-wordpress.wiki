@@ -37,6 +37,11 @@ To publish a free blog on wordpress.com, follow the steps given below:-
 
 1. Post that, the wordpress shall offer you several plans for customisation of your domain.
 
-1. Ignoring all the plans, the users are required to click on start the website for free. As shown:
+1. Ignoring all the plans, the users are required to click on start with a free Website. As shown:
 
+![free](https://github.com/nehanshi0203/how-to-create-free-blog-on-wordpress/blob/main/Screenshot_20210707-144900_YouTube.jpg)
+
+1. Once done, The wordpress shall process the users site and land on their website Set-Up page.
+
+1. The first step would be on to set a webiste name and a tagline. 
 
