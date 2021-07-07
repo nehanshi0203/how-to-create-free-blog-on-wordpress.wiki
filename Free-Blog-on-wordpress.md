@@ -1,5 +1,9 @@
 # Table of Contents
 
+[Follow the steps to Publish your Free blog.](#Follow-the-steps-to-Publish-your-Free-blog)
+
+[Important Tips.](#Important-Tips)
+
 # Follow the steps to Publish your Free blog.
 
 To publish a free blog on wordpress.com, follow the steps given below:-
