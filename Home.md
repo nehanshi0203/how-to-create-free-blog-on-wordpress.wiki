@@ -21,9 +21,13 @@ To publish a free blog on wordpress.com, follow the steps given below:-
 
 1. On the centre of the page is a dialogue box, that presents - "Get Started".
 
-1. Users are required click on that book.
+1. Users are required click on that box, in order to proceed ahead.
 
 1. Once clicked, the following user would be asked to create a account using their gmail or mail ID. 
 
+![create Account](https://github.com/nehanshi0203/how-to-create-free-blog-on-wordpress/blob/main/IMG-0119.jpg)
 
+1. Once the user fills in all the details. They will have to Give a Domain name.
+
+* * Domain Name is basically the name that the user wishes to give to the website.
 
