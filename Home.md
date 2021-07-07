@@ -31,3 +31,12 @@ To publish a free blog on wordpress.com, follow the steps given below:-
 
 * * Domain Name is basically the name that the user wishes to give to the website.
 
+![domain](https://github.com/nehanshi0203/how-to-create-free-blog-on-wordpress/blob/main/IMG-0120.jpg)
+
+1. After entering the domain name, the wordpress site would give the user option for free and paid websites.
+
+1. Post that, the wordpress shall offer you several plans for customisation of your domain.
+
+1. Ignoring all the plans, the users are required to click on start the website for free. As shown:
+
+
