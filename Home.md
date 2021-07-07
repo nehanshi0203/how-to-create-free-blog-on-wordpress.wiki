@@ -15,11 +15,11 @@ To publish a free blog on wordpress.com, follow the steps given below:-
 
 ![Type](https://github.com/nehanshi0203/how-to-create-free-blog-on-wordpress/blob/main/IMG-0117.jpg)
 
-1. Once the user enters the URL. They would directly land on the Below page:
+3. Once the user enters the URL. They would directly land on the Below page:
 
 ![land](https://github.com/nehanshi0203/how-to-create-free-blog-on-wordpress/blob/main/IMG-0118.jpg)
 
-1. On the centre of the page is a dialogue box, that presents - "Get Started".
+4. On the centre of the page is a dialogue box, that presents - "Get Started".
 
 1. Users are required click on that box, in order to proceed ahead.
 
@@ -27,21 +27,28 @@ To publish a free blog on wordpress.com, follow the steps given below:-
 
 ![create Account](https://github.com/nehanshi0203/how-to-create-free-blog-on-wordpress/blob/main/IMG-0119.jpg)
 
-1. Once the user fills in all the details. They will have to Give a Domain name.
+7. Once the user fills in all the details. They will have to Give a Domain name.
 
 * * Domain Name is basically the name that the user wishes to give to the website.
 
 ![domain](https://github.com/nehanshi0203/how-to-create-free-blog-on-wordpress/blob/main/IMG-0120.jpg)
 
-1. After entering the domain name, the wordpress site would give the user option for free and paid websites.
+8. After entering the domain name, the wordpress site would give the user option for free and paid websites.
 
-1. Post that, the wordpress shall offer you several plans for customisation of your domain.
+9. Post that, the wordpress shall offer you several plans for customisation of your domain.
 
-1. Ignoring all the plans, the users are required to click on start with a free Website. As shown:
+10. Ignoring all the plans, the users are required to click on start with a free Website. As shown:
 
 ![free](https://github.com/nehanshi0203/how-to-create-free-blog-on-wordpress/blob/main/Screenshot_20210707-144900_YouTube.jpg)
 
-1. Once done, The wordpress shall process the users site and land on their website Set-Up page.
+11. Once done, The wordpress shall process the users site and land on their website Set-Up page.
 
-1. The first step would be on to set a webiste name and a tagline. 
+12. The first step would be on to set a webiste name and a tagline and then click on save option in the top right corner. 
 
+![site](https://github.com/nehanshi0203/how-to-create-free-blog-on-wordpress/blob/main/IMG-0123%20(1).jpg)
+
+13. The User can then Accordingly update the language setting, menu bar, logo, layout design, font size, diffrent pages on website.
+
+14. As the users wish to create a blog.
+
+15. They must create a page of blog with the layout of their choice and type up the write up.
