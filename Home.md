@@ -13,4 +13,6 @@ To publish a free blog on wordpress.com, follow the steps given below:-
 
 1. Start chrome and type www.wordpress.com or click on [link](https://wordpress.com/)
 
+
+
 Once the user 
